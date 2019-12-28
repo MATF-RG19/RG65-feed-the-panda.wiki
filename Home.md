@@ -16,4 +16,6 @@ Pritiskom na 'D'/'d' put se pomera u levu stranu i na taj nacin deluje kao da se
 
 Plan za sledecu nedelju je da ogranicimo kretanje tako da panda ne moze da sidje sa puta, iscrtamo prepreke i mozda jos neke detalje.
 
+![Nedelja3_1](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja3_1.png)
+![Nedelja3_2](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja3_2.png)
 
