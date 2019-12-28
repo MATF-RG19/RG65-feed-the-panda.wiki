@@ -13,6 +13,7 @@ Omoguceno kretanje pande unapred po putu, levo i desno.
 Pritiskom na taster 'G'/'g' pokrece se animacija kretanja pande po putu.
 Pritiskom na 'A'/'a' put se pomera u desnu stranu i na taj nacin deluje kao da se panda pomera u levu stranu.
 Pritiskom na 'D'/'d' put se pomera u levu stranu i na taj nacin deluje kao da se panda pomera u desnu stranu.
+Azuriran README.md fajl.
 
 Plan za sledecu nedelju je da ogranicimo kretanje tako da panda ne moze da sidje sa puta, iscrtamo prepreke i mozda jos neke detalje.
 
