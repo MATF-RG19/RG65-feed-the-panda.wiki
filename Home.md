@@ -20,3 +20,8 @@ Plan za sledecu nedelju je da ogranicimo kretanje tako da panda ne moze da sidje
 ![Nedelja3_1](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja3_1.png)
 ![Nedelja3_2](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja3_2.png)
 
+### 4. Nedelja
+Ograniceno kretanje pande po putu. Promenjene boje pozadine i puta. Dodate prepreke i lizalice koje panda treba da skuplja.
+
+![Nedelja4_1](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja4_1.png)
+![Nedelja4_2](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja4_2.png)
