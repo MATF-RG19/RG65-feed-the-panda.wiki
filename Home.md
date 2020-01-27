@@ -27,8 +27,14 @@ Ograniceno kretanje pande po putu. Promenjene boje pozadine i puta. Dodate prepr
 ![Nedelja4_2](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja4_2.png)
 
 ### 5. Nedelja
-Dodate teksture. Prosirena staza, dodata nova vrsta prepreka. Podeseno da panda skupljanjem lizalice dobije 10 poena a skupljanjem bombone 5. Nailaskom na roze prepreku gubi se 5 poena, plava prepreka oznacava kraj igre.
-Plan za sledecu nedelju je omoguciti restart igre, refaktorisati kod i mozda dodati neke detalje.
+Dodate teksture. Prosirena staza, dodata nova vrsta prepreka. Podeseno da panda skupljanjem lizalice dobije 10 poena a skupljanjem bombone 5. Nailaskom na roze prepreku gubi se 5 poena, plava prepreka oznacava kraj igre.Takodje, podeseno je da se panda ubrzava na svakih 100p.
+Plan za sledecu nedelju je omoguciti restart igre, refaktorisati kod i mozda dodati neke detalje. 
 
 ![Nedelja5_1](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja5_1.gif)
 ![Nedelja5_2](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja5_2.png)
+
+### 6. Nedelja
+Dodata tekstura za pocetak igrice. Omoguceno je ponovno pokretanje na dugme 'r/R'. Podeseno je da se na svakih 100p "goji" panda cime se otezava igra.
+
+![Nedelja6_1](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja6_1.gif)
+![Nedelja6_2](https://github.com/MATF-RG19/RG65-feed-the-panda/blob/master/Screenshots/Nedelja6_2.png)
